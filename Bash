@@ -1,0 +1,10 @@
+cd desipark-final-owner-deploy
+npm i animejs
+
+# In app/page.tsx add:
+import anime from 'animejs'
+# (keep useEffect above, no watermark text)
+
+git add .
+git commit -m "feat: perfect animejs + programming laptop + owner visible, no watermark letters"
+git push origin main
