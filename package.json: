@@ -1,0 +1,4 @@
+"dependencies": {
+  "animejs": "^3.2.2",
+  "next": "14.2.5"
+}
