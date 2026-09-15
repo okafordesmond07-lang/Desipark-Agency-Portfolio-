@@ -1,0 +1,6 @@
+- actions/checkout@v4
+- actions/setup-node@v4 node 18
+- npm ci
+- npm run build
+- actions/upload-pages-artifact@v3 path: ./out
+- actions/deploy-pages@v4
