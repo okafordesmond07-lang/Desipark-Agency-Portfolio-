@@ -1,0 +1,7 @@
+  anime.timeline({easing:'easeOutExpo'})
+    .add({targets: '.hero-pill', translateY:[30,0], opacity:[0,1], delay: anime.stagger(100)})
+    .add({targets: '.hero-title-line', translateY:[80,0], opacity:[0,1], delay: anime.stagger(120)}, '-=600')
+    .add({targets: '#laptop-wrap', scale:[0.7,1], rotateX:[15,0], opacity:[0,1], translateY:[60,0], duration:1400}, '-=800')
+    .add({targets: '.code-line', translateX:[-30,0], opacity:[0,1], delay: anime.stagger(90)}, '-=500')
+  anime({targets: '#laptop-wrap', translateY:[0,-12], duration:2600, loop:true, direction:'alternate', easing:'easeInOutSine'}) // float
+  anime({targets: '.key', scale:[1,1.1,1], delay: anime.stagger(50, {from:'center'}), loop:true}) // keyboard pulse
