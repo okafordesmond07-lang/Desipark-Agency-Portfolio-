@@ -1,0 +1,3 @@
+basePath: isProd ? '/desipark-agency' : '',
+assetPrefix: isProd ? '/desipark-agency/' : '',
+output: 'export', // static
